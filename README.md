@@ -1,4 +1,3 @@
-```markdown
 # Web Crypto Proxy Skill
 
 **全自动网站加密逻辑分析与双向透明加解密代理工具**
